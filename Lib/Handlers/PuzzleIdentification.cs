@@ -31,8 +31,8 @@ public partial class SouvenirModule
         // Grabs the third game of origin
         var gameThree = GetField<int>(comp, "ChosenGame").Get();
 
-        var gameNames = GetField<string[]>(comp, "GameNames").Get();
-        var gameMusic = gameNames.Select(name => Sounds.GetForeignClip("GSPuzzleIdentification", name)).ToArray();
+        var songNames = GetField<string[]>(comp, "PuzzleMusicNames").Get();
+        var gameMusic = songNames.Select(name => Sounds.GetForeignClip("GSPuzzleIdentification", name)).ToArray();
 
         yield return question(SPuzzleIdentification.Num, args: [Ordinal(1)]).Answers((puzzlesOneAndTwo[0] + 1).ToString("000"));
         yield return question(SPuzzleIdentification.Num, args: [Ordinal(2)]).Answers((puzzlesOneAndTwo[1] + 1).ToString("000"));
