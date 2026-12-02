@@ -14505,6 +14505,7 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Orange Hexabuttons
         [typeof(SOrangeHexabuttons)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "Orangene Hexatasten",
             ModuleNameDative = "Orangenen Hexatasten",
             Gender = Gender.Plural,
@@ -14518,6 +14519,16 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                 {
                     // English: What was the cipher used in {0}?
                     Question = "Welche Chiffre kam bei {0} zum Einsatz?",
+                    Answers = new()
+                    {
+                        ["Atbash"] = "Atbash",
+                        ["Caesar"] = "Caesar",
+                        ["Condi"] = "Condi",
+                        ["Monoalphabetic"] = "Monoalphabetic",
+                        ["Porta"] = "Porta",
+                        ["Ragbaby"] = "Ragbaby",
+                        ["Vigenere"] = "Vigenere",
+                    },
                 },
             },
         },
@@ -16580,25 +16591,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                         ["Green"] = "Grün",
                         ["Yellow"] = "Gelb",
                     },
-                },
-            },
-        },
-
-        // RNG Crystal
-        [typeof(SRNGCrystal)] = new()
-        {
-            ModuleName = "RNG-Kristall",
-            Gender = Gender.Masculine,
-            ManualQuestions = new()
-            {
-                ["Where were the taps?"] = "Wo waren die Taps?",
-            },
-            Questions = new()
-            {
-                [SRNGCrystal.Taps] = new()
-                {
-                    // English: Which bit had a tap in {0}? (The output after shifting is at bit 0.)
-                    Question = "Welches Bit hatte bei {0} einen Tap? (Das Ergebnis nach Verschiebung ist in Bit 0.)",
                 },
             },
         },
@@ -19818,23 +19810,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
             },
         },
 
-        // Superparsing
-        [typeof(SSuperparsing)] = new()
-        {
-            ManualQuestions = new()
-            {
-                ["What was the displayed word?"] = "Welches Wort war auf dem Display?",
-            },
-            Questions = new()
-            {
-                [SSuperparsing.Displayed] = new()
-                {
-                    // English: What was the displayed word in {0}?
-                    Question = "Welches Wort war bei {0} auf dem Display?",
-                },
-            },
-        },
-
         // SUSadmin
         [typeof(SSUSadmin)] = new()
         {
@@ -22382,6 +22357,7 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // White Hexabuttons
         [typeof(SWhiteHexabuttons)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "Weiße Hexatasten",
             ModuleNameDative = "Weißen Hexatasten",
             Gender = Gender.Plural,
@@ -22395,6 +22371,15 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                 {
                     // English: What was the color of the center button in {0}?
                     Question = "Welche Farbe hatte bei {0} die mittlere Taste?",
+                    Answers = new()
+                    {
+                        ["Red"] = "Red",
+                        ["Orange"] = "Orange",
+                        ["Yellow"] = "Yellow",
+                        ["Green"] = "Green",
+                        ["Blue"] = "Blue",
+                        ["Purple"] = "Purple",
+                    },
                 },
             },
         },

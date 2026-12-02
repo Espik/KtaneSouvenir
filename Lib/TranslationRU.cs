@@ -14360,6 +14360,16 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
                 {
                     // English: What was the cipher used in {0}?
                     Question = "What was the cipher used in {0}?",
+                    Answers = new()
+                    {
+                        ["Atbash"] = "Atbash",
+                        ["Caesar"] = "Caesar",
+                        ["Condi"] = "Condi",
+                        ["Monoalphabetic"] = "Monoalphabetic",
+                        ["Porta"] = "Porta",
+                        ["Ragbaby"] = "Ragbaby",
+                        ["Vigenere"] = "Vigenere",
+                    },
                 },
             },
         },
@@ -16364,24 +16374,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
                         ["Green"] = "Зелёного",
                         ["Yellow"] = "Жёлтого",
                     },
-                },
-            },
-        },
-
-        // RNG Crystal
-        [typeof(SRNGCrystal)] = new()
-        {
-            NeedsTranslation = true,
-            ManualQuestions = new()
-            {
-                ["Where were the taps?"] = "Where were the taps?",
-            },
-            Questions = new()
-            {
-                [SRNGCrystal.Taps] = new()
-                {
-                    // English: Which bit had a tap in {0}? (The output after shifting is at bit 0.)
-                    Question = "Which bit had a tap in {0} (the output after shifting is at bit 0)?",
                 },
             },
         },
@@ -19547,23 +19539,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
             },
         },
 
-        // Superparsing
-        [typeof(SSuperparsing)] = new()
-        {
-            ManualQuestions = new()
-            {
-                ["What was the displayed word?"] = "Какое слово было показано?",
-            },
-            Questions = new()
-            {
-                [SSuperparsing.Displayed] = new()
-                {
-                    // English: What was the displayed word in {0}?
-                    Question = "Какое слово было показано {0}?",
-                },
-            },
-        },
-
         // SUSadmin
         [typeof(SSUSadmin)] = new()
         {
@@ -22074,6 +22049,15 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
                 {
                     // English: What was the color of the center button in {0}?
                     Question = "What was the color of the center button in {0}?",
+                    Answers = new()
+                    {
+                        ["Red"] = "Red",
+                        ["Orange"] = "Orange",
+                        ["Yellow"] = "Yellow",
+                        ["Green"] = "Green",
+                        ["Blue"] = "Blue",
+                        ["Purple"] = "Purple",
+                    },
                 },
             },
         },

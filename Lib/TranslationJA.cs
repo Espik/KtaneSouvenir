@@ -14131,6 +14131,16 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
                 {
                     // English: What was the cipher used in {0}?
                     Question = "What was the cipher used in {0}?",
+                    Answers = new()
+                    {
+                        ["Atbash"] = "Atbash",
+                        ["Caesar"] = "Caesar",
+                        ["Condi"] = "Condi",
+                        ["Monoalphabetic"] = "Monoalphabetic",
+                        ["Porta"] = "Porta",
+                        ["Ragbaby"] = "Ragbaby",
+                        ["Vigenere"] = "Vigenere",
+                    },
                 },
             },
         },
@@ -16130,24 +16140,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
                         ["Green"] = "緑",
                         ["Yellow"] = "黄",
                     },
-                },
-            },
-        },
-
-        // RNG Crystal
-        [typeof(SRNGCrystal)] = new()
-        {
-            ModuleName = "乱数クリスタル",
-            ManualQuestions = new()
-            {
-                ["Where were the taps?"] = "タップの位置は？",
-            },
-            Questions = new()
-            {
-                [SRNGCrystal.Taps] = new()
-                {
-                    // English: Which bit had a tap in {0}? (The output after shifting is at bit 0.)
-                    Question = "{0}でタップがあったビットは(点線の位置はビット0)？",
                 },
             },
         },
@@ -19327,24 +19319,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
             },
         },
 
-        // Superparsing
-        [typeof(SSuperparsing)] = new()
-        {
-            ModuleName = "超解析",
-            ManualQuestions = new()
-            {
-                ["What was the displayed word?"] = "表示された単語は？",
-            },
-            Questions = new()
-            {
-                [SSuperparsing.Displayed] = new()
-                {
-                    // English: What was the displayed word in {0}?
-                    Question = "{0}で表示された単語は？",
-                },
-            },
-        },
-
         // SUSadmin
         [typeof(SSUSadmin)] = new()
         {
@@ -21837,6 +21811,15 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
                 {
                     // English: What was the color of the center button in {0}?
                     Question = "What was the color of the center button in {0}?",
+                    Answers = new()
+                    {
+                        ["Red"] = "Red",
+                        ["Orange"] = "Orange",
+                        ["Yellow"] = "Yellow",
+                        ["Green"] = "Green",
+                        ["Blue"] = "Blue",
+                        ["Purple"] = "Purple",
+                    },
                 },
             },
         },
