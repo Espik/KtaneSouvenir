@@ -11914,16 +11914,17 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
         // Metamorse
         [typeof(SMetamorse)] = new()
         {
+            NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What was the extracted letter?"] = "Какая буквы была извлечена?",
+                ["What were the transmitted letters?"] = "What were the transmitted letters?",
             },
             Questions = new()
             {
-                [SMetamorse.ExtractedLetter] = new()
+                [SMetamorse.TransmittedLetter] = new()
                 {
-                    // English: What was the extracted letter in {0}?
-                    Question = "Какая была извлечённая буква {0}?",
+                    // English: Which letter was transmitted, but not the solution, in {0}?
+                    Question = "Which letter was transmitted, but not the solution, in {0}?",
                 },
             },
         },
@@ -15463,8 +15464,8 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
             NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What game did each puzzle come from?"] = "Из какой игры был каждый пазл?",
-                ["What was the name and number of each puzzle?"] = "Какой был номер и название каждого пазла?",
+                ["What music played for each puzzle?"] = "What music played for each puzzle?",
+                ["What was the number of each puzzle?"] = "What was the number of each puzzle?",
             },
             Questions = new()
             {
@@ -15474,28 +15475,11 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
                     // Example: What was the first puzzle number in Puzzle Identification?
                     Question = "Какое было {1}-е число пазла {0}?",
                 },
-                [SPuzzleIdentification.Game] = new()
+                [SPuzzleIdentification.Music] = new()
                 {
-                    // English: What game was the {1} puzzle in {0} from?
-                    // Example: What game was the first puzzle in Puzzle Identification from?
-                    Question = "Из какой игры был {1}-й пазл {0}?",
-                    Answers = new()
-                    {
-                        ["Professor Layton and the Curious Village"] = "Professor Layton and the Curious Village",
-                        ["Professor Layton and Pandora's Box"] = "Professor Layton and Pandora's Box",
-                        ["Professor Layton and the Lost Future"] = "Professor Layton and the Lost Future",
-                        ["Professor Layton and the Spectre's Call"] = "Professor Layton and the Spectre's Call",
-                        ["Professor Layton and the Miracle Mask"] = "Professor Layton and the Miracle Mask",
-                        ["Professor Layton and the Azran Legacy"] = "Professor Layton and the Azran Legacy",
-                        ["Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy"] = "Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy",
-                        ["Professor Layton vs. Phoenix Wright: Ace Attorney"] = "Professor Layton vs. Phoenix Wright: Ace Attorney",
-                    },
-                },
-                [SPuzzleIdentification.Name] = new()
-                {
-                    // English: What was the {1} puzzle in {0}?
-                    // Example: What was the first puzzle in Puzzle Identification?
-                    Question = "Какой был {1}-й пазл {0}?",
+                    // English: What music played for the {1} puzzle in {0}?
+                    // Example: What music played for the first puzzle in Puzzle Identification?
+                    Question = "What music played for the {1} puzzle in {0}?",
                 },
             },
         },

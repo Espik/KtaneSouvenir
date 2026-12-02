@@ -91,18 +91,18 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Cruel Keypads         │  Forget Me Now      │  Mad Memory            │  Safety Square          │
     Cursed Double-Oh      │  Forget The Colors  │  Master Tapes          │  Simon Smothers         │
 
-## Implemented by Espik (46)
+## Implemented by Espik (47)
 
-    100 Levels of Defusal  │  Exoplanets        │  Not Who’s on First      │  Simon Stages          │  Unfair Cipher
-    Blockbusters           │  Finite Automata   │  Not X-Ray               │  Simon Supports        │  Unfair’s Cruel Revenge
-    Boolean Wires          │  Following Orders  │  Phosphorescence         │  Sorting               │  Unfair’s Revenge
-    Challenge & Contact    │  Forget Any Color  │  Pixel Cipher            │  Stacked Sequences     │  Unicode
-    Coffeebucks            │  Hexabutton, The   │  Playfair Cipher         │  Swan, The             │  X-Ray
-    Directional Button     │  Hyperlink, The    │  Reformed Role Reversal  │  Synchronization       │  XmORse Code
-    Dragon Energy          │  Infinite Loop     │  Regular Crazy Talk      │  T-Words               │
-    Dreamcipher            │  Not Coordinates   │  Role Reversal           │  Thinking Wires        │
-    Encrypted Morse        │  Not Morsematics   │  Samsung, The            │  Thirty One            │
-    Etterna                │  Not Murder        │  Simon Shapes            │  Tricky Tetris Pieces  │
+    100 Levels of Defusal  │  Exoplanets        │  Not Murder              │  Simon Shapes       │  Tricky Tetris Pieces
+    Blockbusters           │  Finite Automata   │  Not Who’s on First      │  Simon Stages       │  Unfair Cipher
+    Boolean Wires          │  Following Orders  │  Not X-Ray               │  Simon Supports     │  Unfair’s Cruel Revenge
+    Challenge & Contact    │  Forget Any Color  │  Phosphorescence         │  Sorting            │  Unfair’s Revenge
+    Coffeebucks            │  Hexabutton, The   │  Pixel Cipher            │  Stacked Sequences  │  Unicode
+    Directional Button     │  Hyperlink, The    │  Playfair Cipher         │  Swan, The          │  X-Ray
+    Dragon Energy          │  Infinite Loop     │  Reformed Role Reversal  │  Synchronization    │  XmORse Code
+    Dreamcipher            │  Metamorse         │  Regular Crazy Talk      │  T-Words            │
+    Encrypted Morse        │  Not Coordinates   │  Role Reversal           │  Thinking Wires     │
+    Etterna                │  Not Morsematics   │  Samsung, The            │  Thirty One         │
 
 ## Implemented by Hawker (36)
 
@@ -135,14 +135,6 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Deck of Many Things, The  │  Hypercube, The      │  Necronomicon, The  │  Ultracube, The      │
     Decolored Squares         │  iPhone, The         │  Pie                │  USA Maze            │
 
-## Implemented by tandyCake (22)
-
-    Algorithmia    │  Kanye Encounter, The  │  Math ’em         │  Numpath               │  Touch Transmission
-    Breakfast Egg  │  Keypad Magnified      │  Metamorse        │  Red Herring           │  USA Cycle
-    Digisibility   │  Ladders               │  Not Piano Keys   │  Shogi Identification  │
-    Flyswatting    │  LEDs                  │  Not Text Field   │  Stupid Slots          │
-    Forget Me      │  M-Seq                 │  Not Word Search  │  Tasque Managing       │
-
 ## Implemented by Infusion (21)
 
     Accelerando         │  Fur Cipher            │  Misery Squares      │  Simple Hexabuttons  │  Wonder Cipher
@@ -150,6 +142,14 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Blind Arrows        │  Heptabutton, The      │  Orange Hexabuttons  │  Spangled Stars      │
     Brown Hexabuttons   │  Lettered Hexabuttons  │  Purple Hexabuttons  │  Tau                 │
     Faulty Accelerando  │  Levenshtein Distance  │  Red Hexabuttons     │  White Hexabuttons   │
+
+## Implemented by tandyCake (21)
+
+    Algorithmia    │  Kanye Encounter, The  │  Math ’em         │  Red Herring           │  USA Cycle
+    Breakfast Egg  │  Keypad Magnified      │  Not Piano Keys   │  Shogi Identification  │
+    Digisibility   │  Ladders               │  Not Text Field   │  Stupid Slots          │
+    Flyswatting    │  LEDs                  │  Not Word Search  │  Tasque Managing       │
+    Forget Me      │  M-Seq                 │  Numpath          │  Touch Transmission    │
 
 ## Implemented by TasThiluna (18)
 

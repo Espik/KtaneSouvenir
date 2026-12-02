@@ -12013,16 +12013,17 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Metamorse
         [typeof(SMetamorse)] = new()
         {
+            NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What was the extracted letter?"] = "Welcher Buchstabe wurde entnommen?",
+                ["What were the transmitted letters?"] = "What were the transmitted letters?",
             },
             Questions = new()
             {
-                [SMetamorse.ExtractedLetter] = new()
+                [SMetamorse.TransmittedLetter] = new()
                 {
-                    // English: What was the extracted letter in {0}?
-                    Question = "Welcher Buchstabe wurde bei {0} entnommen?",
+                    // English: Which letter was transmitted, but not the solution, in {0}?
+                    Question = "Which letter was transmitted, but not the solution, in {0}?",
                 },
             },
         },
@@ -15642,10 +15643,11 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Puzzle Identification
         [typeof(SPuzzleIdentification)] = new()
         {
+            NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What game did each puzzle come from?"] = "Welches Rätsel war aus welchem Spiel?",
-                ["What was the name and number of each puzzle?"] = "Welches Rätsel hatte welchen Namen und welche Nummer?",
+                ["What music played for each puzzle?"] = "What music played for each puzzle?",
+                ["What was the number of each puzzle?"] = "What was the number of each puzzle?",
             },
             Questions = new()
             {
@@ -15655,28 +15657,11 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                     // Example: What was the first puzzle number in Puzzle Identification?
                     Question = "Was war bei {0} die {1}e Rätselnummer?",
                 },
-                [SPuzzleIdentification.Game] = new()
+                [SPuzzleIdentification.Music] = new()
                 {
-                    // English: What game was the {1} puzzle in {0} from?
-                    // Example: What game was the first puzzle in Puzzle Identification from?
-                    Question = "Aus welchem Spiel war bei {0} das {1}e Rätsel?",
-                    Answers = new()
-                    {
-                        ["Professor Layton and the Curious Village"] = "Professor Layton and the Curious Village",
-                        ["Professor Layton and Pandora's Box"] = "Professor Layton and Pandora's Box",
-                        ["Professor Layton and the Lost Future"] = "Professor Layton and the Lost Future",
-                        ["Professor Layton and the Spectre's Call"] = "Professor Layton and the Spectre's Call",
-                        ["Professor Layton and the Miracle Mask"] = "Professor Layton and the Miracle Mask",
-                        ["Professor Layton and the Azran Legacy"] = "Professor Layton and the Azran Legacy",
-                        ["Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy"] = "Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy",
-                        ["Professor Layton vs. Phoenix Wright: Ace Attorney"] = "Professor Layton vs. Phoenix Wright: Ace Attorney",
-                    },
-                },
-                [SPuzzleIdentification.Name] = new()
-                {
-                    // English: What was the {1} puzzle in {0}?
-                    // Example: What was the first puzzle in Puzzle Identification?
-                    Question = "Was war bei {0} das {1}e Rätsel?",
+                    // English: What music played for the {1} puzzle in {0}?
+                    // Example: What music played for the first puzzle in Puzzle Identification?
+                    Question = "What music played for the {1} puzzle in {0}?",
                 },
             },
         },

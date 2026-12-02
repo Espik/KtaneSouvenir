@@ -11690,17 +11690,18 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
         // Metamorse
         [typeof(SMetamorse)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "メタモールス",
             ManualQuestions = new()
             {
-                ["What was the extracted letter?"] = "抽出された文字は？",
+                ["What were the transmitted letters?"] = "What were the transmitted letters?",
             },
             Questions = new()
             {
-                [SMetamorse.ExtractedLetter] = new()
+                [SMetamorse.TransmittedLetter] = new()
                 {
-                    // English: What was the extracted letter in {0}?
-                    Question = "{0}で抽出された英字は？",
+                    // English: Which letter was transmitted, but not the solution, in {0}?
+                    Question = "Which letter was transmitted, but not the solution, in {0}?",
                 },
             },
         },
@@ -15223,11 +15224,12 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
         // Puzzle Identification
         [typeof(SPuzzleIdentification)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "パズル識別",
             ManualQuestions = new()
             {
-                ["What game did each puzzle come from?"] = "各パズルの元になったゲームは？",
-                ["What was the name and number of each puzzle?"] = "各パズルの名前と数字は？",
+                ["What music played for each puzzle?"] = "What music played for each puzzle?",
+                ["What was the number of each puzzle?"] = "What was the number of each puzzle?",
             },
             Questions = new()
             {
@@ -15237,28 +15239,11 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
                     // Example: What was the first puzzle number in Puzzle Identification?
                     Question = "{0}の{1}回目の数字は？",
                 },
-                [SPuzzleIdentification.Game] = new()
+                [SPuzzleIdentification.Music] = new()
                 {
-                    // English: What game was the {1} puzzle in {0} from?
-                    // Example: What game was the first puzzle in Puzzle Identification from?
-                    Question = "{0}の{1}回目に使用されたゲームの種類は？",
-                    Answers = new()
-                    {
-                        ["Professor Layton and the Curious Village"] = "レイトン教授と不思議な町",
-                        ["Professor Layton and Pandora's Box"] = "レイトン教授と悪魔の箱",
-                        ["Professor Layton and the Lost Future"] = "レイトン教授と最後の時間旅行",
-                        ["Professor Layton and the Spectre's Call"] = "レイトン教授と魔神の笛",
-                        ["Professor Layton and the Miracle Mask"] = "レイトン教授と奇跡の仮面",
-                        ["Professor Layton and the Azran Legacy"] = "レイトン教授と超文明Aの遺産",
-                        ["Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy"] = "レイトン ミステリージャーニー カトリーエイルと大富豪の陰謀",
-                        ["Professor Layton vs. Phoenix Wright: Ace Attorney"] = "レイトン教授VS逆転裁判",
-                    },
-                },
-                [SPuzzleIdentification.Name] = new()
-                {
-                    // English: What was the {1} puzzle in {0}?
-                    // Example: What was the first puzzle in Puzzle Identification?
-                    Question = "{0}の{1}回目のパズル名は？",
+                    // English: What music played for the {1} puzzle in {0}?
+                    // Example: What music played for the first puzzle in Puzzle Identification?
+                    Question = "What music played for the {1} puzzle in {0}?",
                 },
             },
         },
