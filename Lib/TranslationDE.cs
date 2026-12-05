@@ -12031,16 +12031,17 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Metapuzzle
         [typeof(SMetapuzzle)] = new()
         {
+            NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What was the final answer?"] = "Was war das Lösungswort am Ende?",
+                ["What words appeared when solving the sub-puzzles?"] = "What words appeared when solving the sub-puzzles?",
             },
             Questions = new()
             {
-                [SMetapuzzle.Answer] = new()
+                [SMetapuzzle.ReceivedWord] = new()
                 {
-                    // English: What was the final answer in {0}?
-                    Question = "Was war bei {0} die abschließende Antwort?",
+                    // English: Which of these words appeared when you solved a sub-puzzle in {0}?
+                    Question = "Which of these words appeared when you solved a sub-puzzle in {0}?",
                 },
             },
         },

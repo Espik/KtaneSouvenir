@@ -11709,17 +11709,18 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
         // Metapuzzle
         [typeof(SMetapuzzle)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "メタパズル",
             ManualQuestions = new()
             {
-                ["What was the final answer?"] = "最終的な回答は？",
+                ["What words appeared when solving the sub-puzzles?"] = "What words appeared when solving the sub-puzzles?",
             },
             Questions = new()
             {
-                [SMetapuzzle.Answer] = new()
+                [SMetapuzzle.ReceivedWord] = new()
                 {
-                    // English: What was the final answer in {0}?
-                    Question = "{0}の最終的な答えは？",
+                    // English: Which of these words appeared when you solved a sub-puzzle in {0}?
+                    Question = "Which of these words appeared when you solved a sub-puzzle in {0}?",
                 },
             },
         },

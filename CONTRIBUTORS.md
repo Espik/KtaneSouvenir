@@ -91,18 +91,18 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Cruel Keypads         │  Forget Me Now      │  Mad Memory            │  Safety Square          │
     Cursed Double-Oh      │  Forget The Colors  │  Master Tapes          │  Simon Smothers         │
 
-## Implemented by Espik (47)
+## Implemented by Espik (48)
 
-    100 Levels of Defusal  │  Exoplanets        │  Not Murder              │  Simon Shapes       │  Tricky Tetris Pieces
-    Blockbusters           │  Finite Automata   │  Not Who’s on First      │  Simon Stages       │  Unfair Cipher
-    Boolean Wires          │  Following Orders  │  Not X-Ray               │  Simon Supports     │  Unfair’s Cruel Revenge
-    Challenge & Contact    │  Forget Any Color  │  Phosphorescence         │  Sorting            │  Unfair’s Revenge
-    Coffeebucks            │  Hexabutton, The   │  Pixel Cipher            │  Stacked Sequences  │  Unicode
-    Directional Button     │  Hyperlink, The    │  Playfair Cipher         │  Swan, The          │  X-Ray
-    Dragon Energy          │  Infinite Loop     │  Reformed Role Reversal  │  Synchronization    │  XmORse Code
-    Dreamcipher            │  Metamorse         │  Regular Crazy Talk      │  T-Words            │
-    Encrypted Morse        │  Not Coordinates   │  Role Reversal           │  Thinking Wires     │
-    Etterna                │  Not Morsematics   │  Samsung, The            │  Thirty One         │
+    100 Levels of Defusal  │  Exoplanets        │  Not Morsematics         │  Samsung, The       │  Thirty One
+    Blockbusters           │  Finite Automata   │  Not Murder              │  Simon Shapes       │  Tricky Tetris Pieces
+    Boolean Wires          │  Following Orders  │  Not Who’s on First      │  Simon Stages       │  Unfair Cipher
+    Challenge & Contact    │  Forget Any Color  │  Not X-Ray               │  Simon Supports     │  Unfair’s Cruel Revenge
+    Coffeebucks            │  Hexabutton, The   │  Phosphorescence         │  Sorting            │  Unfair’s Revenge
+    Directional Button     │  Hyperlink, The    │  Pixel Cipher            │  Stacked Sequences  │  Unicode
+    Dragon Energy          │  Infinite Loop     │  Playfair Cipher         │  Swan, The          │  X-Ray
+    Dreamcipher            │  Metamorse         │  Reformed Role Reversal  │  Synchronization    │  XmORse Code
+    Encrypted Morse        │  Metapuzzle        │  Regular Crazy Talk      │  T-Words            │
+    Etterna                │  Not Coordinates   │  Role Reversal           │  Thinking Wires     │
 
 ## Implemented by Hawker (36)
 
@@ -230,7 +230,6 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Long Words               │  GoodHood
     Mahjong                  │  River
     Main Page                │  ObjectsCountries
-    Metapuzzle               │  GoodHood
     Minsk Metro              │  rand06
     Module Maze              │  River
     Octadecayotton, The      │  Emik
