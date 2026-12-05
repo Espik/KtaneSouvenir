@@ -12013,17 +12013,16 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Metamorse
         [typeof(SMetamorse)] = new()
         {
-            NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What were the transmitted letters?"] = "What were the transmitted letters?",
+                ["What were the transmitted letters?"] = "Welche Buchstaben wurden übermittelt?",
             },
             Questions = new()
             {
                 [SMetamorse.TransmittedLetter] = new()
                 {
                     // English: Which letter was transmitted, but not the solution, in {0}?
-                    Question = "Which letter was transmitted, but not the solution, in {0}?",
+                    Question = "Welcher Buchstabe wurde bei {0} übermittelt, war aber nicht die Lösung?",
                 },
             },
         },
@@ -12031,17 +12030,17 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Metapuzzle
         [typeof(SMetapuzzle)] = new()
         {
-            NeedsTranslation = true,
+            ModuleName = "Metarätsel",
             ManualQuestions = new()
             {
-                ["What words appeared when solving the sub-puzzles?"] = "What words appeared when solving the sub-puzzles?",
+                ["What words appeared when solving the sub-puzzles?"] = "Welche Wörter erschienen beim Lösen der Teilrätsel?",
             },
             Questions = new()
             {
                 [SMetapuzzle.ReceivedWord] = new()
                 {
                     // English: Which of these words appeared when you solved a sub-puzzle in {0}?
-                    Question = "Which of these words appeared when you solved a sub-puzzle in {0}?",
+                    Question = "Welches Wort erschien bei {0} beim Lösen eines der Teilrätsel?",
                 },
             },
         },
@@ -14507,7 +14506,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Orange Hexabuttons
         [typeof(SOrangeHexabuttons)] = new()
         {
-            NeedsTranslation = true,
             ModuleName = "Orangene Hexatasten",
             ModuleNameDative = "Orangenen Hexatasten",
             Gender = Gender.Plural,
@@ -14524,12 +14522,12 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                     Answers = new()
                     {
                         ["Atbash"] = "Atbash",
-                        ["Caesar"] = "Caesar",
+                        ["Caesar"] = "Cäsar",
                         ["Condi"] = "Condi",
-                        ["Monoalphabetic"] = "Monoalphabetic",
+                        ["Monoalphabetic"] = "Monoalphabetisch",
                         ["Porta"] = "Porta",
                         ["Ragbaby"] = "Ragbaby",
-                        ["Vigenere"] = "Vigenere",
+                        ["Vigenere"] = "Vigenère",
                     },
                 },
             },
@@ -15644,11 +15642,12 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Puzzle Identification
         [typeof(SPuzzleIdentification)] = new()
         {
-            NeedsTranslation = true,
+            ModuleName = "Rätselidentifikation",
+            Gender = Gender.Feminine,
             ManualQuestions = new()
             {
-                ["What music played for each puzzle?"] = "What music played for each puzzle?",
-                ["What was the number of each puzzle?"] = "What was the number of each puzzle?",
+                ["What music played for each puzzle?"] = "Welche Musik war bei welchem Rätsel zu hören?",
+                ["What was the number of each puzzle?"] = "Welches Rätsel hatte welche Nummer?",
             },
             Questions = new()
             {
@@ -15662,7 +15661,7 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                 {
                     // English: What music played for the {1} puzzle in {0}?
                     // Example: What music played for the first puzzle in Puzzle Identification?
-                    Question = "What music played for the {1} puzzle in {0}?",
+                    Question = "Welche Musik war bei {0} beim {1}en Rätsel zu hören?",
                 },
             },
         },
@@ -22343,7 +22342,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // White Hexabuttons
         [typeof(SWhiteHexabuttons)] = new()
         {
-            NeedsTranslation = true,
             ModuleName = "Weiße Hexatasten",
             ModuleNameDative = "Weißen Hexatasten",
             Gender = Gender.Plural,
@@ -22359,12 +22357,12 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                     Question = "Welche Farbe hatte bei {0} die mittlere Taste?",
                     Answers = new()
                     {
-                        ["Red"] = "Red",
+                        ["Red"] = "Rot",
                         ["Orange"] = "Orange",
-                        ["Yellow"] = "Yellow",
-                        ["Green"] = "Green",
-                        ["Blue"] = "Blue",
-                        ["Purple"] = "Purple",
+                        ["Yellow"] = "Gelb",
+                        ["Green"] = "Grün",
+                        ["Blue"] = "Blau",
+                        ["Purple"] = "Lila",
                     },
                 },
             },
