@@ -23,7 +23,7 @@ public partial class SouvenirModule
         yield return WaitForSolve;
 
         var solutionLetter = GetField<char>(comp, "solution").Get();
-        var transmittedLetters = fldTransmittedLetters.Get().ToCharArray().Except([solutionLetter]).Select(x => x.ToString()).ToArray();
+        var transmittedLetters = fldTransmittedLetters.Get().Except([solutionLetter]).Select(x => x.ToString()).ToArray();
 
         yield return question(SMetamorse.TransmittedLetter).Answers(transmittedLetters, preferredWrong: [solutionLetter.ToString()]);
     }
