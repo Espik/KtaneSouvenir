@@ -1702,7 +1702,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
             {
                 ["What was the screen number?"] = "画面上の数字は？",
                 ["What was the edgework represented by each barcode?"] = "各バーコードが示すエッジワークは？",
-                ["What was the answer for each barcode?"] = "各バーコードの回答は？",
             },
             Questions = new()
             {
@@ -1727,12 +1726,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
                         ["UNLIT INDICATORS"] = "点灯していないインジケーター",
                         ["INDICATORS"] = "インジケーター",
                     },
-                },
-                [SBarcodeCipher.BarcodeAnswers] = new()
-                {
-                    // English: What was the answer for the {1} barcode in {0}?
-                    // Example: What was the answer for the first barcode in Barcode Cipher?
-                    Question = "{0}の{1}番目の回答は？",
                 },
             },
         },
@@ -2523,30 +2516,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
                     // English: Which letter was present in the {1} stage of {0}?
                     // Example: Which letter was present in the first stage of Boolean Wires?
                     Question = "{0}のステージ{1}で表示された文字は？",
-                },
-            },
-        },
-
-        // Boomtar the Great
-        [typeof(SBoomtarTheGreat)] = new()
-        {
-            ModuleName = "偉大なるブームター",
-            ManualQuestions = new()
-            {
-                ["What were the first and second rules?"] = "一番目のルールと二番目のルールは？",
-            },
-            Questions = new()
-            {
-                [SBoomtarTheGreat.Rules] = new()
-                {
-                    // English: What was rule {1} in {0}?
-                    // Example: What was rule one in Boomtar the Great?
-                    Question = "{0}のルール{1}は？",
-                    Arguments = new()
-                    {
-                        ["one"] = "1",
-                        ["two"] = "2",
-                    },
                 },
             },
         },
@@ -7077,24 +7046,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
             },
         },
 
-        // Flyswatting
-        [typeof(SFlyswatting)] = new()
-        {
-            ModuleName = "ハエ叩き",
-            ManualQuestions = new()
-            {
-                ["Which flies were present, but not in the solution?"] = "存在していたが、回答ではないハエは？",
-            },
-            Questions = new()
-            {
-                [SFlyswatting.Unpressed] = new()
-                {
-                    // English: Which fly was present, but not in the solution in {0}?
-                    Question = "{0}に存在したが、答えに含まれていないハエは？",
-                },
-            },
-        },
-
         // Following Orders
         [typeof(SFollowingOrders)] = new()
         {
@@ -8027,17 +7978,18 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
         // Girlfriend
         [typeof(SGirlfriend)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "ガールフレンド",
             ManualQuestions = new()
             {
-                ["What was the chosen language?"] = "選択された言語は？",
+                ["What song clip played?"] = "What song clip played?",
             },
             Questions = new()
             {
-                [SGirlfriend.Language] = new()
+                [SGirlfriend.Song] = new()
                 {
-                    // English: What was the language sung in {0}?
-                    Question = "{0}で歌っていた言語は？",
+                    // English: What song clip played in {0}?
+                    Question = "What song clip played in {0}?",
                 },
             },
         },
@@ -8589,14 +8541,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
                 {
                     // English: Which fruit were there five of in {0}?
                     Question = "{0}に5個あった果物は？",
-                    Answers = new()
-                    {
-                        ["Strawberries"] = "イチゴ",
-                        ["Melons"] = "メロン",
-                        ["Lemons"] = "レモン",
-                        ["Raspberries"] = "ラズベリー",
-                        ["Bananas"] = "バナナ",
-                    },
                 },
                 [SHalliGalli.Counts] = new()
                 {
@@ -17024,17 +16968,18 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
         // Sign Language
         [typeof(SSignLanguage)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "手話",
             ManualQuestions = new()
             {
-                ["What was the deciphered word?"] = "復号した単語は？",
+                ["What letters were displayed?"] = "What letters were displayed?",
             },
             Questions = new()
             {
-                [SSignLanguage.Word] = new()
+                [SSignLanguage.Letters] = new()
                 {
-                    // English: What was the deciphered word in {0}?
-                    Question = "{0}で解読した単語は？",
+                    // English: Which letter was displayed in {0}?
+                    Question = "Which letter was displayed in {0}?",
                 },
             },
         },

@@ -39,28 +39,28 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Colored Squares          │  Human Resources       │  Not Memory               │  Simon Signals          │  Yellow Huffman Cipher
     Colored Switches         │  Identity Parade       │  Object Shows             │  Simon Sings            │  Zero, Zero
 
-## Implemented by Anonymous (100)
+## Implemented by Anonymous (99)
 
-    ↻↺                         │  Color One Two            │  Hickory Dickory Dock  │  Not Red Arrows             │  Simon Swizzles
-    ❖                          │  Coloured Cylinder        │  Hidden Value, The     │  Not The Plunger Button     │  Skewers
-    0                          │  Concentration            │  HyperForget           │  Number Game, The           │  Smash, Marry, Kill
-    1, 2, 3 Game, The          │  Connected Monitors       │  KayMazey Talk         │  One Links To All           │  Starstruck
-    21                         │  Dialtones                │  Keypad Maze           │  Pentabutton, The           │  Stroop’s Test
-    A Message                  │  Divided Squares          │  Keypad Sequence       │  Pickup Identification      │  Subbly Jubbly
-    Amusement Parks            │  Doofenshmirtz Evil Inc.  │  Kooky Keypad          │  Pointless Machines         │  SUSadmin
-    Audio Morse                │  Double Arrows            │  Kugelblitz            │  Prison Break               │  TAC
-    Big Bean                   │  Double Listening         │  Labyrinth, The        │  Puzzling Hexabuttons       │  Thirty Dollar Module
-    Blindfolded Yahtzee        │  Double Screen            │  Maroon Button, The    │  Q & A                      │  Tribal Council
-    Blinking Notes             │  Emoji                    │  Maze Swap             │  Quantum Passwords          │  Unordered Keys
-    Bone Apple Tea             │  Faerie Fires             │  Module Maneuvers      │  Quantum Ternary Converter  │  Updog
-    Boob Tube                  │  Forget Our Voices        │  Money Game            │  Quiplash                   │  Variety
-    Boomtar the Great          │  Fuse Box, The            │  Mssngv Wls            │  Red Button’t               │  Walking Cube
-    Bottom Gear                │  Ghost Movement           │  N&Ns                  │  ReGret-B Filtering         │  Watching Paint Dry
-    Buttonage                  │  Goofy’s Game             │  Naming Conventions    │  Reordered Keys             │  White Arrows
-    CA-RPS                     │  Grand Piano              │  Next In Line          │  RPS Judging                │  Wumbo
-    Cacti’s Conundrum          │  Gyromaze                 │  Not Colour Flash      │  Saturn                     │  X-Ring
-    Chinese Remainder Theorem  │  Halli Galli              │  Not Double-Oh         │  Simon Smiles               │  XY-Ray
-    Coffee Beans               │  hexOrbits                │  Not Password          │  Simon Subdivides           │  Yellow Button’t
+    ↻↺                         │  Coloured Cylinder        │  Hidden Value, The   │  Not The Plunger Button     │  Skewers
+    ❖                          │  Concentration            │  HyperForget         │  Number Game, The           │  Smash, Marry, Kill
+    0                          │  Connected Monitors       │  KayMazey Talk       │  One Links To All           │  Starstruck
+    1, 2, 3 Game, The          │  Dialtones                │  Keypad Maze         │  Pentabutton, The           │  Stroop’s Test
+    21                         │  Divided Squares          │  Keypad Sequence     │  Pickup Identification      │  Subbly Jubbly
+    A Message                  │  Doofenshmirtz Evil Inc.  │  Kooky Keypad        │  Pointless Machines         │  SUSadmin
+    Amusement Parks            │  Double Arrows            │  Kugelblitz          │  Prison Break               │  TAC
+    Audio Morse                │  Double Listening         │  Labyrinth, The      │  Puzzling Hexabuttons       │  Thirty Dollar Module
+    Big Bean                   │  Double Screen            │  Maroon Button, The  │  Q & A                      │  Tribal Council
+    Blindfolded Yahtzee        │  Emoji                    │  Maze Swap           │  Quantum Passwords          │  Unordered Keys
+    Blinking Notes             │  Faerie Fires             │  Module Maneuvers    │  Quantum Ternary Converter  │  Updog
+    Bone Apple Tea             │  Forget Our Voices        │  Money Game          │  Quiplash                   │  Variety
+    Boob Tube                  │  Fuse Box, The            │  Mssngv Wls          │  Red Button’t               │  Walking Cube
+    Bottom Gear                │  Ghost Movement           │  N&Ns                │  ReGret-B Filtering         │  Watching Paint Dry
+    Buttonage                  │  Goofy’s Game             │  Naming Conventions  │  Reordered Keys             │  White Arrows
+    CA-RPS                     │  Grand Piano              │  Next In Line        │  RPS Judging                │  Wumbo
+    Cacti’s Conundrum          │  Gyromaze                 │  Not Colour Flash    │  Saturn                     │  X-Ring
+    Chinese Remainder Theorem  │  Halli Galli              │  Not Double-Oh       │  Simon Smiles               │  XY-Ray
+    Coffee Beans               │  hexOrbits                │  Not Password        │  Simon Subdivides           │  Yellow Button’t
+    Color One Two              │  Hickory Dickory Dock     │  Not Red Arrows      │  Simon Swizzles             │
 
 ## Implemented by Quinn Wuest (60)
 
@@ -91,29 +91,28 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Cruel Keypads         │  Forget Me Now      │  Mad Memory            │  Safety Square          │
     Cursed Double-Oh      │  Forget The Colors  │  Master Tapes          │  Simon Smothers         │
 
-## Implemented by Espik (48)
+## Implemented by Espik (49)
 
-    100 Levels of Defusal  │  Exoplanets        │  Not Morsematics         │  Samsung, The       │  Thirty One
-    Blockbusters           │  Finite Automata   │  Not Murder              │  Simon Shapes       │  Tricky Tetris Pieces
-    Boolean Wires          │  Following Orders  │  Not Who’s on First      │  Simon Stages       │  Unfair Cipher
-    Challenge & Contact    │  Forget Any Color  │  Not X-Ray               │  Simon Supports     │  Unfair’s Cruel Revenge
-    Coffeebucks            │  Hexabutton, The   │  Phosphorescence         │  Sorting            │  Unfair’s Revenge
-    Directional Button     │  Hyperlink, The    │  Pixel Cipher            │  Stacked Sequences  │  Unicode
-    Dragon Energy          │  Infinite Loop     │  Playfair Cipher         │  Swan, The          │  X-Ray
-    Dreamcipher            │  Metamorse         │  Reformed Role Reversal  │  Synchronization    │  XmORse Code
-    Encrypted Morse        │  Metapuzzle        │  Regular Crazy Talk      │  T-Words            │
-    Etterna                │  Not Coordinates   │  Role Reversal           │  Thinking Wires     │
+    100 Levels of Defusal  │  Exoplanets        │  Not Morsematics         │  Samsung, The       │  Thinking Wires
+    Blockbusters           │  Finite Automata   │  Not Murder              │  Sign Language      │  Thirty One
+    Boolean Wires          │  Following Orders  │  Not Who’s on First      │  Simon Shapes       │  Tricky Tetris Pieces
+    Challenge & Contact    │  Forget Any Color  │  Not X-Ray               │  Simon Stages       │  Unfair Cipher
+    Coffeebucks            │  Hexabutton, The   │  Phosphorescence         │  Simon Supports     │  Unfair’s Cruel Revenge
+    Directional Button     │  Hyperlink, The    │  Pixel Cipher            │  Sorting            │  Unfair’s Revenge
+    Dragon Energy          │  Infinite Loop     │  Playfair Cipher         │  Stacked Sequences  │  Unicode
+    Dreamcipher            │  Metamorse         │  Reformed Role Reversal  │  Swan, The          │  X-Ray
+    Encrypted Morse        │  Metapuzzle        │  Regular Crazy Talk      │  Synchronization    │  XmORse Code
+    Etterna                │  Not Coordinates   │  Role Reversal           │  T-Words            │
 
-## Implemented by Hawker (36)
+## Implemented by Hawker (35)
 
-    3N+1                     │  DetoNATO              │  Garnet Thief, The  │  RGB Sequences                      │  Suits and Colours
-    Arena, The               │  Dimension Disruption  │  Girlfriend         │  Robot Programming                  │  UNO!
-    Bar Charts               │  Disordered Keys       │  High Score, The    │  Scrutiny Squares                   │  Valves
-    Book of Mario            │  Earthbound            │  Kuro               │  Sign Language                      │  Weakest Link, The
-    Bordered Keys            │  Error Codes           │  Ladder Lottery     │  Simon Serves                       │
-    Character Slots          │  Find The Date         │  LED Grid           │  Sonic & Knuckles                   │
-    Conditional Buttons      │  Flavor Text EX        │  Mixometer          │  Spongebob Birthday Identification  │
-    Customer Identification  │  Garfield Kart         │  Module Movements   │  Subway                             │
+    3N+1                 │  Customer Identification  │  Flavor Text EX     │  LED Grid           │  Sonic & Knuckles
+    Arena, The           │  DetoNATO                 │  Garfield Kart      │  Mixometer          │  Spongebob Birthday Identification
+    Bar Charts           │  Dimension Disruption     │  Garnet Thief, The  │  Module Movements   │  Subway
+    Book of Mario        │  Disordered Keys          │  Girlfriend         │  RGB Sequences      │  Suits and Colours
+    Bordered Keys        │  Earthbound               │  High Score, The    │  Robot Programming  │  UNO!
+    Character Slots      │  Error Codes              │  Kuro               │  Scrutiny Squares   │  Valves
+    Conditional Buttons  │  Find The Date            │  Ladder Lottery     │  Simon Serves       │  Weakest Link, The
 
 ## Implemented by BigCrunch22 (32)
 
@@ -143,13 +142,12 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Brown Hexabuttons   │  Lettered Hexabuttons  │  Purple Hexabuttons  │  Tau                 │
     Faulty Accelerando  │  Levenshtein Distance  │  Red Hexabuttons     │  White Hexabuttons   │
 
-## Implemented by tandyCake (21)
+## Implemented by tandyCake (20)
 
-    Algorithmia    │  Kanye Encounter, The  │  Math ’em         │  Red Herring           │  USA Cycle
-    Breakfast Egg  │  Keypad Magnified      │  Not Piano Keys   │  Shogi Identification  │
-    Digisibility   │  Ladders               │  Not Text Field   │  Stupid Slots          │
-    Flyswatting    │  LEDs                  │  Not Word Search  │  Tasque Managing       │
-    Forget Me      │  M-Seq                 │  Numpath          │  Touch Transmission    │
+    Algorithmia    │  Kanye Encounter, The  │  M-Seq           │  Not Word Search       │  Stupid Slots
+    Breakfast Egg  │  Keypad Magnified      │  Math ’em        │  Numpath               │  Tasque Managing
+    Digisibility   │  Ladders               │  Not Piano Keys  │  Red Herring           │  Touch Transmission
+    Forget Me      │  LEDs                  │  Not Text Field  │  Shogi Identification  │  USA Cycle
 
 ## Implemented by TasThiluna (18)
 

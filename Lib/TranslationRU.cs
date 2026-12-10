@@ -1892,7 +1892,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
             {
                 ["What was the screen number?"] = "Какое число было на экране?",
                 ["What was the edgework represented by each barcode?"] = "Какой компонент бомбы был представлен каждым штрих кодом?",
-                ["What was the answer for each barcode?"] = "Какой был ответ для каждого штрих кода?",
             },
             Questions = new()
             {
@@ -1917,12 +1916,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
                         ["UNLIT INDICATORS"] = "UNLIT INDICATORS",
                         ["INDICATORS"] = "INDICATORS",
                     },
-                },
-                [SBarcodeCipher.BarcodeAnswers] = new()
-                {
-                    // English: What was the answer for the {1} barcode in {0}?
-                    // Example: What was the answer for the first barcode in Barcode Cipher?
-                    Question = "Какой был ответ на {1}-й штрихкод {0}?",
                 },
             },
         },
@@ -2714,29 +2707,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
                     // English: Which letter was present in the {1} stage of {0}?
                     // Example: Which letter was present in the first stage of Boolean Wires?
                     Question = "Which letter was present in the {1} stage of {0}?",
-                },
-            },
-        },
-
-        // Boomtar the Great
-        [typeof(SBoomtarTheGreat)] = new()
-        {
-            ManualQuestions = new()
-            {
-                ["What were the first and second rules?"] = "Какое было первое и второе правило?",
-            },
-            Questions = new()
-            {
-                [SBoomtarTheGreat.Rules] = new()
-                {
-                    // English: What was rule {1} in {0}?
-                    // Example: What was rule one in Boomtar the Great?
-                    Question = "Какое было {1} правило {0}?",
-                    Arguments = new()
-                    {
-                        ["one"] = "первое",
-                        ["two"] = "второе",
-                    },
                 },
             },
         },
@@ -7284,23 +7254,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
             },
         },
 
-        // Flyswatting
-        [typeof(SFlyswatting)] = new()
-        {
-            ManualQuestions = new()
-            {
-                ["Which flies were present, but not in the solution?"] = "Какие мухи присутствовали, но не в решении?",
-            },
-            Questions = new()
-            {
-                [SFlyswatting.Unpressed] = new()
-                {
-                    // English: Which fly was present, but not in the solution in {0}?
-                    Question = "Какая муха присутствовала, но не была частью решения {0}?",
-                },
-            },
-        },
-
         // Following Orders
         [typeof(SFollowingOrders)] = new()
         {
@@ -8245,16 +8198,17 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
         // Girlfriend
         [typeof(SGirlfriend)] = new()
         {
+            NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What was the chosen language?"] = "Какой язык был выбран?",
+                ["What song clip played?"] = "What song clip played?",
             },
             Questions = new()
             {
-                [SGirlfriend.Language] = new()
+                [SGirlfriend.Song] = new()
                 {
-                    // English: What was the language sung in {0}?
-                    Question = "На каком языке была песня {0}?",
+                    // English: What song clip played in {0}?
+                    Question = "What song clip played in {0}?",
                 },
             },
         },
@@ -8804,14 +8758,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
                 {
                     // English: Which fruit were there five of in {0}?
                     Question = "Каких фруктов было пять {0}?",
-                    Answers = new()
-                    {
-                        ["Strawberries"] = "Клубники",
-                        ["Melons"] = "Арбузов",
-                        ["Lemons"] = "Лемонов",
-                        ["Raspberries"] = "Малины",
-                        ["Bananas"] = "Бананов",
-                    },
                 },
                 [SHalliGalli.Counts] = new()
                 {
@@ -17253,16 +17199,17 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
         // Sign Language
         [typeof(SSignLanguage)] = new()
         {
+            NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What was the deciphered word?"] = "Какое слово было расшифровано?",
+                ["What letters were displayed?"] = "What letters were displayed?",
             },
             Questions = new()
             {
-                [SSignLanguage.Word] = new()
+                [SSignLanguage.Letters] = new()
                 {
-                    // English: What was the deciphered word in {0}?
-                    Question = "Какое слово было расшифровано {0}?",
+                    // English: Which letter was displayed in {0}?
+                    Question = "Which letter was displayed in {0}?",
                 },
             },
         },

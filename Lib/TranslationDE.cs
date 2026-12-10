@@ -1754,11 +1754,11 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Barcode Cipher
         [typeof(SBarcodeCipher)] = new()
         {
+            NeedsTranslation = true,
             ManualQuestions = new()
             {
                 ["What was the screen number?"] = "Welche Zahl war auf dem Display?",
                 ["What was the edgework represented by each barcode?"] = "Welche Peripherie-Info wurde durch welchen Barcode erfragt?",
-                ["What was the answer for each barcode?"] = "Welcher Barcode ergab welche Lösung?",
             },
             Questions = new()
             {
@@ -1783,12 +1783,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                         ["UNLIT INDICATORS"] = "UNLIT INDICATORS",
                         ["INDICATORS"] = "INDICATORS",
                     },
-                },
-                [SBarcodeCipher.BarcodeAnswers] = new()
-                {
-                    // English: What was the answer for the {1} barcode in {0}?
-                    // Example: What was the answer for the first barcode in Barcode Cipher?
-                    Question = "Was war bei {0} die Lösung für den {1}en Barcode?",
                 },
             },
         },
@@ -2591,31 +2585,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                     // English: Which letter was present in the {1} stage of {0}?
                     // Example: Which letter was present in the first stage of Boolean Wires?
                     Question = "Welcher Buchstabe war bei {0} in der {1}en Stufe auf dem Display?",
-                },
-            },
-        },
-
-        // Boomtar the Great
-        [typeof(SBoomtarTheGreat)] = new()
-        {
-            ModuleName = "Boomtar der Große",
-            Gender = Gender.Masculine,
-            ManualQuestions = new()
-            {
-                ["What were the first and second rules?"] = "Was waren die erste und zweite Regel?",
-            },
-            Questions = new()
-            {
-                [SBoomtarTheGreat.Rules] = new()
-                {
-                    // English: What was rule {1} in {0}?
-                    // Example: What was rule one in Boomtar the Great?
-                    Question = "Was war bei {0} Regel Nr. {1}?",
-                    Arguments = new()
-                    {
-                        ["one"] = "1",
-                        ["two"] = "2",
-                    },
                 },
             },
         },
@@ -7282,24 +7251,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
             },
         },
 
-        // Flyswatting
-        [typeof(SFlyswatting)] = new()
-        {
-            ModuleName = "Fliegenschlagen",
-            ManualQuestions = new()
-            {
-                ["Which flies were present, but not in the solution?"] = "Welche Fliegen waren vorhanden aber nicht Teil der Lösung?",
-            },
-            Questions = new()
-            {
-                [SFlyswatting.Unpressed] = new()
-                {
-                    // English: Which fly was present, but not in the solution in {0}?
-                    Question = "Welche Fliege war bei {0} anwesend, aber nicht Teil der Lösung?",
-                },
-            },
-        },
-
         // Following Orders
         [typeof(SFollowingOrders)] = new()
         {
@@ -8242,18 +8193,19 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Girlfriend
         [typeof(SGirlfriend)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "Freundin",
             Gender = Gender.Feminine,
             ManualQuestions = new()
             {
-                ["What was the chosen language?"] = "Welche Sprache war ausgewählt?",
+                ["What song clip played?"] = "What song clip played?",
             },
             Questions = new()
             {
-                [SGirlfriend.Language] = new()
+                [SGirlfriend.Song] = new()
                 {
-                    // English: What was the language sung in {0}?
-                    Question = "In welcher Sprache wurde in {0} gesungen?",
+                    // English: What song clip played in {0}?
+                    Question = "What song clip played in {0}?",
                 },
             },
         },
@@ -8827,14 +8779,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                 {
                     // English: Which fruit were there five of in {0}?
                     Question = "Von welcher Frucht gab es bei {0} fünf?",
-                    Answers = new()
-                    {
-                        ["Strawberries"] = "Erdbeeren",
-                        ["Melons"] = "Melonen",
-                        ["Lemons"] = "Zitronen",
-                        ["Raspberries"] = "Himbeeren",
-                        ["Bananas"] = "Bananen",
-                    },
                 },
                 [SHalliGalli.Counts] = new()
                 {
@@ -17490,18 +17434,18 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Sign Language
         [typeof(SSignLanguage)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "Zeichensprache",
-            Gender = Gender.Feminine,
             ManualQuestions = new()
             {
-                ["What was the deciphered word?"] = "Welches Wort wurde entziffert?",
+                ["What letters were displayed?"] = "What letters were displayed?",
             },
             Questions = new()
             {
-                [SSignLanguage.Word] = new()
+                [SSignLanguage.Letters] = new()
                 {
-                    // English: What was the deciphered word in {0}?
-                    Question = "Welches Wort wurde bei {0} entziffert?",
+                    // English: Which letter was displayed in {0}?
+                    Question = "Which letter was displayed in {0}?",
                 },
             },
         },
