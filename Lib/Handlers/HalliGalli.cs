@@ -6,7 +6,7 @@ using static Souvenir.AnswerLayout;
 
 public enum SHalliGalli
 {
-    [Question("Which fruit were there five of in {0}?", ThreeColumns6Answers, AnswerType = InfoType.Sprites)]
+    [Question("Which fruit were there five of in {0}?", ThreeColumns6Answers, AnswerType = InfoType.Sprites, SpriteFieldName = "HalliGalliSprites")]
     Fruit,
 
     [Question("What were the relevant counts in {0}?", TwoColumns4Answers, "5", "1 4", "2 3", "1 1 3", "1 2 2")]
@@ -21,8 +21,6 @@ public partial class SouvenirModule
     private IEnumerator<SouvenirInstruction> ProcessHalliGalli(ModuleData module)
     {
         var comp = GetComponent(module, "halliGalli");
-        var fruitSprites = GetArrayField<Texture>(comp, "fruitTextures", isPublic: true).Get(expectedLength: 5).Select(tx => ((Texture2D) tx).ToSprite()).ToArray();
-
         var bell = GetField<KMSelectable>(comp, "bell", isPublic: true).Get();
         var stage = GetIntField(comp, "stage");
         var fruit = -1;
@@ -54,7 +52,7 @@ public partial class SouvenirModule
         if (fruit == -1 || figure == "")
             throw new AbandonModuleException($"The solution was somehow missed. (fruit={fruit}, figure={figure})");
 
-        yield return question(SHalliGalli.Fruit).Answers(fruitSprites[fruit], all: fruitSprites);
+        yield return question(SHalliGalli.Fruit).Answers(HalliGalliSprites[fruit], all: HalliGalliSprites);
         yield return question(SHalliGalli.Counts).Answers(figure);
     }
 }

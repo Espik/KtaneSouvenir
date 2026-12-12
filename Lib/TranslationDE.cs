@@ -8198,14 +8198,14 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
             Gender = Gender.Feminine,
             ManualQuestions = new()
             {
-                ["What song clip played?"] = "What song clip played?",
+                ["Which song clip played?"] = "Which song clip played?",
             },
             Questions = new()
             {
                 [SGirlfriend.Song] = new()
                 {
-                    // English: What song clip played in {0}?
-                    Question = "What song clip played in {0}?",
+                    // English: Which song clip played in {0}?
+                    Question = "Which song clip played in {0}?",
                 },
             },
         },

@@ -5,14 +5,14 @@ using static Souvenir.AnswerLayout;
 
 public enum SGirlfriend
 {
-    [Question("What song clip played in {0}?", TwoColumns4Answers, AnswerType = InfoType.Audio, ForeignAudioID = "Girlfriend", AudioSizeMultiplier = 16)]
+    [Question("Which song clip played in {0}?", TwoColumns4Answers, AnswerType = InfoType.Audio, ForeignAudioID = "Girlfriend", AudioSizeMultiplier = 16)]
     Song
 }
 
 public partial class SouvenirModule
 {
     [Handler("Girlfriend", "Girlfriend", typeof(SGirlfriend), "Hawker")]
-    [ManualQuestion("What song clip played?")]
+    [ManualQuestion("Which song clip played?")]
     private IEnumerator<SouvenirInstruction> ProcessGirlfriend(ModuleData module)
     {
         var comp = GetComponent(module, "Girlfriend");
