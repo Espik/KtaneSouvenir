@@ -6471,7 +6471,7 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
             NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What were the keyword, the transposition key and the encrypted word?"] = "Какое было ключевое слово, ключ транспозиции и зашифрованное слово?",
+                ["What were the keywords, the transposition key and the encrypted word?"] = "What were the keywords, the transposition key and the encrypted word?",
             },
             Questions = new()
             {

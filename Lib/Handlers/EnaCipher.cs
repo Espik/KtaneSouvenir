@@ -29,7 +29,7 @@ public enum SEnaCipher
 public partial class SouvenirModule
 {
     [Handler("enaCipher", "ƎNA Cipher", typeof(SEnaCipher), "KiloBites", jsonFileName: "ENA Cipher")]
-    [ManualQuestion("What were the keyword, the transposition key and the encrypted word?")]
+    [ManualQuestion("What were the keywords, the transposition key and the encrypted word?")]
     private IEnumerator<SouvenirInstruction> ProcessEnaCipher(ModuleData module)
     {
         var comp = GetComponent(module, "enaCipherScript");

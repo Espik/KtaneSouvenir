@@ -8,7 +8,7 @@ using static Souvenir.AnswerLayout;
 
 public enum SGarnetThief
 {
-    [Question("Which faction did {1} claim to be in {0}?", TwoColumns4Answers, "Mafia", "Cartel", "Beggar", "Police", Arguments = ["Jungmoon", "Yeonseung", "Jinho", "Dongmin", "Kyunghoon", "Kyungran", "Yoohyun", "Junseok", "Sangmin", "Yohwan", "Yoonsun", "Hyunmin", "Junghyun"], ArgumentGroupSize = 1)]
+    [Question("Which faction did {1} claim to be in {0}?", TwoColumns4Answers, AnswerType = InfoType.Sprites, SpriteFieldName = "GarnetThiefSprites", Arguments = ["Jungmoon", "Yeonseung", "Jinho", "Dongmin", "Kyunghoon", "Kyungran", "Yoohyun", "Junseok", "Sangmin", "Yohwan", "Yoonsun", "Hyunmin", "Junghyun"], ArgumentGroupSize = 1)]
     Claim
 }
 
@@ -37,6 +37,6 @@ public partial class SouvenirModule
         yield return WaitForSolve;
 
         for (var i = 0; i < 7; i++)
-            yield return question(SGarnetThief.Claim, args: [fldName.GetFrom(contestants[i]).ToString()]).Answers(fldClaimedFaction.GetFrom(contestants[i]).ToString());
+            yield return question(SGarnetThief.Claim, args: [fldName.GetFrom(contestants[i]).ToString()]).Answers(GarnetThiefSprites.First(spr => spr.name == fldClaimedFaction.GetFrom(contestants[i]).ToString()), all: GarnetThiefSprites);
     }
 }

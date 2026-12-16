@@ -6429,11 +6429,12 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // ƎNA Cipher
         [typeof(SEnaCipher)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "ƎNA-Geheimschrift",
             Gender = Gender.Feminine,
             ManualQuestions = new()
             {
-                ["What were the keyword, the transposition key and the encrypted word?"] = "Was war das Schlüsselwort, der Umstellungsschlüssel und das verschlüsselte Wort?",
+                ["What were the keywords, the transposition key and the encrypted word?"] = "What were the keywords, the transposition key and the encrypted word?",
             },
             Questions = new()
             {

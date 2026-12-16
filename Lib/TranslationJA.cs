@@ -6253,7 +6253,7 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
             ModuleName = "エナ暗号",
             ManualQuestions = new()
             {
-                ["What were the keyword, the transposition key and the encrypted word?"] = "キーワードと転置キー、暗号化された単語は？",
+                ["What were the keywords, the transposition key and the encrypted word?"] = "What were the keywords, the transposition key and the encrypted word?",
             },
             Questions = new()
             {
