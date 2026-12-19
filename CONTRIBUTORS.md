@@ -62,47 +62,47 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Coffee Beans               │  hexOrbits                │  Not Password        │  Simon Subdivides           │  Yellow Button’t
     Color One Two              │  Hickory Dickory Dock     │  Not Red Arrows      │  Simon Swizzles             │
 
-## Implemented by Quinn Wuest (60)
+## Implemented by Quinn Wuest (59)
 
-    .--/---/..-.       │  Cyan Button, The  │  Match Refereeing          │  Papa’s Pizzeria      │  Slow Math
-    3 LEDs             │  Denial Displays   │  Mystic Square             │  Parity               │  Small Talk
-    4D Tunnels         │  Double Digits     │  Navigation Determination  │  Quadrants            │  Spelling Bee
-    Adventure Game     │  eeB gnillepS      │  Neptune                   │  Reverse Morse        │  Synapse Says
-    Alcoholic Rampage  │  English Entries   │  Nim                       │  RGB Encryption       │  Triple Term
-    Ángel Hernández    │  Épelle-moi Ça     │  Not Colored Switches      │  Robo-Scanner         │  Uncolour Flash
-    Bamboozled Again   │  Guess Who?        │  Not Connection Check      │  Rule of Three        │  Unown Cipher
-    Big Circle         │  Horrible Memory   │  Not Number Pad            │  Scramboozled Eggain  │  Unpleasant Squares
-    Bulb, The          │  Hunting           │  Not Perspective Pegs      │  Simon Said           │  Varicolour Flash
-    Caesar Psycho      │  Ingredients       │  Not The Bulb              │  Simon Selects        │  Who’s on Gas
-    Cheep Checkout     │  Jewel Vault, The  │  Not X01                   │  Simon Shuffles       │  Word Count
-    Coordination       │  Letter Math       │  Off Keys                  │  Simultaneous Simons  │  xobekuJ ehT
+    .--/---/..-.       │  Cyan Button, The  │  Match Refereeing          │  Parity               │  Small Talk
+    3 LEDs             │  Denial Displays   │  Mystic Square             │  Quadrants            │  Spelling Bee
+    4D Tunnels         │  Double Digits     │  Navigation Determination  │  Reverse Morse        │  Synapse Says
+    Adventure Game     │  eeB gnillepS      │  Neptune                   │  RGB Encryption       │  Triple Term
+    Alcoholic Rampage  │  English Entries   │  Nim                       │  Robo-Scanner         │  Uncolour Flash
+    Ángel Hernández    │  Épelle-moi Ça     │  Not Connection Check      │  Rule of Three        │  Unown Cipher
+    Bamboozled Again   │  Guess Who?        │  Not Number Pad            │  Scramboozled Eggain  │  Unpleasant Squares
+    Big Circle         │  Horrible Memory   │  Not Perspective Pegs      │  Simon Said           │  Varicolour Flash
+    Bulb, The          │  Hunting           │  Not The Bulb              │  Simon Selects        │  Who’s on Gas
+    Caesar Psycho      │  Ingredients       │  Not X01                   │  Simon Shuffles       │  Word Count
+    Cheep Checkout     │  Jewel Vault, The  │  Off Keys                  │  Simultaneous Simons  │  xobekuJ ehT
+    Coordination       │  Letter Math       │  Papa’s Pizzeria           │  Slow Math            │
 
-## Implemented by Kuro (53)
+## Implemented by Kuro (52)
 
-    ...?                  │  Double Expert      │  Forget This           │  Memory Wires           │  Simon Stacks
-    64                    │  Duck, The          │  Gadgetron Vendor      │  Not Colored Squares    │  Snowflakes
-    Alphabet Numbers      │  Encrypted Dice     │  Hinges                │  Old Fogey              │  Tea Set, The
-    Blinkstop             │  Faulty Buttons     │  Juxtacolored Squares  │  Orientation Hypercube  │  Technical Keypad
-    Broken Guitar Chords  │  Five Letter Words  │  Kanji                 │  Periodic Words         │  Tetriamonds
-    Burger Alarm          │  FizzBuzz           │  Keywords              │  Procedural Maze        │  Tip Toe
-    Character Shift       │  Follow Me          │  Know Your Way         │  Question Mark          │  Triamonds
-    Coloured Cubes        │  Forget Everything  │  Langton’s Anteater    │  Quiz Buzz              │  Warning Signs
-    Cruel Binary          │  Forget Me Not      │  Light Bulbs           │  Recursive Password     │  WASD
-    Cruel Keypads         │  Forget Me Now      │  Mad Memory            │  Safety Square          │
-    Cursed Double-Oh      │  Forget The Colors  │  Master Tapes          │  Simon Smothers         │
+    ...?                  │  Double Expert      │  Forget This           │  Memory Wires           │  Snowflakes
+    64                    │  Duck, The          │  Gadgetron Vendor      │  Not Colored Squares    │  Tea Set, The
+    Alphabet Numbers      │  Encrypted Dice     │  Hinges                │  Old Fogey              │  Technical Keypad
+    Blinkstop             │  Faulty Buttons     │  Juxtacolored Squares  │  Orientation Hypercube  │  Tetriamonds
+    Broken Guitar Chords  │  Five Letter Words  │  Kanji                 │  Periodic Words         │  Tip Toe
+    Burger Alarm          │  FizzBuzz           │  Keywords              │  Procedural Maze        │  Triamonds
+    Character Shift       │  Follow Me          │  Know Your Way         │  Question Mark          │  Warning Signs
+    Coloured Cubes        │  Forget Everything  │  Langton’s Anteater    │  Quiz Buzz              │  WASD
+    Cruel Binary          │  Forget Me Not      │  Light Bulbs           │  Safety Square          │
+    Cruel Keypads         │  Forget Me Now      │  Mad Memory            │  Simon Smothers         │
+    Cursed Double-Oh      │  Forget The Colors  │  Master Tapes          │  Simon Stacks           │
 
-## Implemented by Espik (49)
+## Implemented by Espik (50)
 
-    100 Levels of Defusal  │  Exoplanets        │  Not Morsematics         │  Samsung, The       │  Thinking Wires
-    Blockbusters           │  Finite Automata   │  Not Murder              │  Sign Language      │  Thirty One
-    Boolean Wires          │  Following Orders  │  Not Who’s on First      │  Simon Shapes       │  Tricky Tetris Pieces
-    Challenge & Contact    │  Forget Any Color  │  Not X-Ray               │  Simon Stages       │  Unfair Cipher
-    Coffeebucks            │  Hexabutton, The   │  Phosphorescence         │  Simon Supports     │  Unfair’s Cruel Revenge
-    Directional Button     │  Hyperlink, The    │  Pixel Cipher            │  Sorting            │  Unfair’s Revenge
-    Dragon Energy          │  Infinite Loop     │  Playfair Cipher         │  Stacked Sequences  │  Unicode
-    Dreamcipher            │  Metamorse         │  Reformed Role Reversal  │  Swan, The          │  X-Ray
-    Encrypted Morse        │  Metapuzzle        │  Regular Crazy Talk      │  Synchronization    │  XmORse Code
-    Etterna                │  Not Coordinates   │  Role Reversal           │  T-Words            │
+    100 Levels of Defusal  │  Exoplanets            │  Not Coordinates         │  Role Reversal      │  T-Words
+    Blockbusters           │  Finite Automata       │  Not Morsematics         │  Samsung, The       │  Thinking Wires
+    Boolean Wires          │  Following Orders      │  Not Murder              │  Sign Language      │  Thirty One
+    Challenge & Contact    │  Forget Any Color      │  Not Who’s on First      │  Simon Shapes       │  Tricky Tetris Pieces
+    Coffeebucks            │  Hexabutton, The       │  Not X-Ray               │  Simon Stages       │  Unfair Cipher
+    Directional Button     │  Hyperlink, The        │  Phosphorescence         │  Simon Supports     │  Unfair’s Cruel Revenge
+    Dragon Energy          │  Infinite Loop         │  Pixel Cipher            │  Sorting            │  Unfair’s Revenge
+    Dreamcipher            │  Metamorse             │  Playfair Cipher         │  Stacked Sequences  │  Unicode
+    Encrypted Morse        │  Metapuzzle            │  Reformed Role Reversal  │  Swan, The          │  X-Ray
+    Etterna                │  Not Colored Switches  │  Regular Crazy Talk      │  Synchronization    │  XmORse Code
 
 ## Implemented by Hawker (35)
 
@@ -188,15 +188,15 @@ The following is a list of modules supported by Souvenir, and the fine people wh
     Abyss           │  Flashing Arrows  │  Pie Flash         │  Quick Arithmetic  │  WhoOF
     Color Addition  │  Homophones       │  Prime Encryption  │  Who’s on Morse    │
 
-## Implemented by GhostSalt (8)
-
-    Entry Number Four  │  Game of Life Cruel   │  Mazeseeker     │  Puzzle Identification
-    Entry Number One   │  Maze Identification  │  Not The Screw  │  Xenocryst, The
-
 ## Implemented by NickLatkovich (8)
 
     Alfa-Bravo    │  Character Codes      │  Eight          │  Stability
     Binary Shift  │  Colors Maximization  │  Space Traders  │  Sysadmin
+
+## Implemented by GhostSalt (7)
+
+    Entry Number Four  │  Game of Life Cruel  │  Not The Screw          │  Xenocryst, The
+    Entry Number One   │  Mazeseeker          │  Puzzle Identification  │
 
 ## Implemented by Marksam (6)
 

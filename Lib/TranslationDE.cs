@@ -11621,52 +11621,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
             },
         },
 
-        // Maze Identification
-        [typeof(SMazeIdentification)] = new()
-        {
-            ModuleName = "Labyrinth-Identifikation",
-            Gender = Gender.Feminine,
-            ManualQuestions = new()
-            {
-                ["What was the seed?"] = "Was war der Seedcode?",
-                ["What function did each button have?"] = "Welche Taste hatte welche Funktion?",
-            },
-            Questions = new()
-            {
-                [SMazeIdentification.Seed] = new()
-                {
-                    // English: What was the seed of the maze in {0}?
-                    Question = "Was war bei {0} der Seedcode des Labyrinths?",
-                },
-                [SMazeIdentification.Num] = new()
-                {
-                    // English: What was the function of button {1} in {0}?
-                    // Example: What was the function of button 1 in Maze Identification?
-                    Question = "Welche Funktion hatte bei {0} die {1}-Taste?",
-                    Answers = new()
-                    {
-                        ["Forwards"] = "Vorwärts",
-                        ["Clockwise"] = "Im-Uhrzeigersinn",
-                        ["Backwards"] = "Rückwärts",
-                        ["Counter-clockwise"] = "Gegen-den-Uhrzeigersinn",
-                    },
-                },
-                [SMazeIdentification.Func] = new()
-                {
-                    // English: Which button {1} in {0}?
-                    // Example: Which button moved you forwards in Maze Identification?
-                    Question = "Mit welcher Taste bei {0} {1}?",
-                    Arguments = new()
-                    {
-                        ["moved you forwards"] = "ging es vorwärts",
-                        ["turned you clockwise"] = "drehte man sich im Uhrzeigersinn",
-                        ["moved you backwards"] = "ging es rückwärts",
-                        ["turned you counter-clockwise"] = "drehte man sich gegen den Uhrzeigersinn",
-                    },
-                },
-            },
-        },
-
         // Mazematics
         [typeof(SMazematics)] = new()
         {
@@ -12653,7 +12607,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
             ManualQuestions = new()
             {
                 ["What were the obtained digits?"] = "Wie lauteten die ermittelten Ziffern?",
-                ["What was the final number from the iteration process?"] = "Was war die letzte Ziffer aus dem Iterationsprozess?",
             },
             Questions = new()
             {
@@ -12662,11 +12615,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                     // English: What was the {1} obtained digit in {0}?
                     // Example: What was the first obtained digit in M-Seq?
                     Question = "Was war bei {0} die {1}e erhaltene Ziffer?",
-                },
-                [SMSeq.Submitted] = new()
-                {
-                    // English: What was the final number from the iteration process in {0}?
-                    Question = "Was war bei {0} die letzte Zahl in der Iteration?",
                 },
             },
         },
@@ -13205,18 +13153,20 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
         // Not Colored Switches
         [typeof(SNotColoredSwitches)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "Gefärbte Schalter Mal Anders",
             Gender = Gender.Plural,
             ManualQuestions = new()
             {
-                ["What was the encrypted word?"] = "Wie lautete das verschlüsselte Wort?",
+                ["What letters were displayed when flipping the switches up?"] = "What letters were displayed when flipping the switches up?",
             },
             Questions = new()
             {
-                [SNotColoredSwitches.Word] = new()
+                [SNotColoredSwitches.Letters] = new()
                 {
-                    // English: What was the encrypted word in {0}?
-                    Question = "Was war bei {0} das verschlüsselte Wort?",
+                    // English: What letter was displayed when the {1} switch was flipped up in {0}?
+                    // Example: What letter was displayed when the first switch was flipped up in Not Colored Switches?
+                    Question = "What letter was displayed when the {1} switch was flipped up in {0}?",
                 },
             },
         },
@@ -16018,31 +15968,6 @@ public class Translation_de : TranslationBase<Translation_de.TranslationInfo_de>
                         ["Black"] = "Schwarz",
                         ["White"] = "Weiß",
                     },
-                },
-            },
-        },
-
-        // Recursive Password
-        [typeof(SRecursivePassword)] = new()
-        {
-            ModuleName = "Rekursives Passwort",
-            ModuleNameDative = "Rekursiven Passwort",
-            ManualQuestions = new()
-            {
-                ["What were the incomplete words?"] = "Wie lauteten die unvollständigen Wörter?",
-                ["What was the password?"] = "Wie lautete das Passwort?",
-            },
-            Questions = new()
-            {
-                [SRecursivePassword.NonPasswordWords] = new()
-                {
-                    // English: Which of these words appeared, but was not the password, in {0}?
-                    Question = "Welches dieser Wörter kam bei {0} vor, war aber nicht das Passwort?",
-                },
-                [SRecursivePassword.Password] = new()
-                {
-                    // English: What was the password in {0}?
-                    Question = "Was war bei {0} das Passwort?",
                 },
             },
         },

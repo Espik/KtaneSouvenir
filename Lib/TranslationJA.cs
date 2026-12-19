@@ -11301,51 +11301,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
             },
         },
 
-        // Maze Identification
-        [typeof(SMazeIdentification)] = new()
-        {
-            NeedsTranslation = true,
-            ManualQuestions = new()
-            {
-                ["What was the seed?"] = "Seed値は？",
-                ["What function did each button have?"] = "各ボタンの機能は？",
-            },
-            Questions = new()
-            {
-                [SMazeIdentification.Seed] = new()
-                {
-                    // English: What was the seed of the maze in {0}?
-                    Question = "{0}の迷路のシード値は？",
-                },
-                [SMazeIdentification.Num] = new()
-                {
-                    // English: What was the function of button {1} in {0}?
-                    // Example: What was the function of button 1 in Maze Identification?
-                    Question = "{0}のボタン{1}の機能は？",
-                    Answers = new()
-                    {
-                        ["Forwards"] = "前進",
-                        ["Clockwise"] = "時計回り",
-                        ["Backwards"] = "後退",
-                        ["Counter-clockwise"] = "反時計回り",
-                    },
-                },
-                [SMazeIdentification.Func] = new()
-                {
-                    // English: Which button {1} in {0}?
-                    // Example: Which button moved you forwards in Maze Identification?
-                    Question = "{0}で{1}ボタンは？",
-                    Arguments = new()
-                    {
-                        ["moved you forwards"] = "前進する",
-                        ["turned you clockwise"] = "時計回りに回る",
-                        ["moved you backwards"] = "後退する",
-                        ["turned you counter-clockwise"] = "反時計回りに回る",
-                    },
-                },
-            },
-        },
-
         // Mazematics
         [typeof(SMazematics)] = new()
         {
@@ -12319,7 +12274,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
             ManualQuestions = new()
             {
                 ["What were the obtained digits?"] = "得られた数字は？",
-                ["What was the final number from the iteration process?"] = "繰り返し作業による、最終的な数字は？",
             },
             Questions = new()
             {
@@ -12328,11 +12282,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
                     // English: What was the {1} obtained digit in {0}?
                     // Example: What was the first obtained digit in M-Seq?
                     Question = "{0}の{1}番目に獲得した数字は？",
-                },
-                [SMSeq.Submitted] = new()
-                {
-                    // English: What was the final number from the iteration process in {0}?
-                    Question = "{0}の最後の繰り返しで得た最終値は？",
                 },
             },
         },
@@ -12855,17 +12804,19 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
         // Not Colored Switches
         [typeof(SNotColoredSwitches)] = new()
         {
+            NeedsTranslation = true,
             ModuleName = "偽色付きスイッチ",
             ManualQuestions = new()
             {
-                ["What was the encrypted word?"] = "暗号化された単語は？",
+                ["What letters were displayed when flipping the switches up?"] = "What letters were displayed when flipping the switches up?",
             },
             Questions = new()
             {
-                [SNotColoredSwitches.Word] = new()
+                [SNotColoredSwitches.Letters] = new()
                 {
-                    // English: What was the encrypted word in {0}?
-                    Question = "{0}で暗号化されていた単語は？",
+                    // English: What letter was displayed when the {1} switch was flipped up in {0}?
+                    // Example: What letter was displayed when the first switch was flipped up in Not Colored Switches?
+                    Question = "What letter was displayed when the {1} switch was flipped up in {0}?",
                 },
             },
         },
@@ -15586,30 +15537,6 @@ public class Translation_ja : TranslationBase<TranslationInfo<QuestionTranslatio
                         ["Black"] = "Black",
                         ["White"] = "White",
                     },
-                },
-            },
-        },
-
-        // Recursive Password
-        [typeof(SRecursivePassword)] = new()
-        {
-            ModuleName = "桃色ボタン",
-            ManualQuestions = new()
-            {
-                ["What were the incomplete words?"] = "不完全なパスワードは？",
-                ["What was the password?"] = "パスワードは？",
-            },
-            Questions = new()
-            {
-                [SRecursivePassword.NonPasswordWords] = new()
-                {
-                    // English: Which of these words appeared, but was not the password, in {0}?
-                    Question = "{0}で出現したがパスワードではなかった単語は？",
-                },
-                [SRecursivePassword.Password] = new()
-                {
-                    // English: What was the password in {0}?
-                    Question = "{0}のパスワードは？",
                 },
             },
         },

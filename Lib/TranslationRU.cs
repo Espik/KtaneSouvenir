@@ -11524,50 +11524,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
             },
         },
 
-        // Maze Identification
-        [typeof(SMazeIdentification)] = new()
-        {
-            ManualQuestions = new()
-            {
-                ["What was the seed?"] = "Какое было зерно?",
-                ["What function did each button have?"] = "Какая функция была у каждой кнопки?",
-            },
-            Questions = new()
-            {
-                [SMazeIdentification.Seed] = new()
-                {
-                    // English: What was the seed of the maze in {0}?
-                    Question = "Какое было зерно у лабиринта {0}?",
-                },
-                [SMazeIdentification.Num] = new()
-                {
-                    // English: What was the function of button {1} in {0}?
-                    // Example: What was the function of button 1 in Maze Identification?
-                    Question = "Какая была функция у кнопки {1} {0}?",
-                    Answers = new()
-                    {
-                        ["Forwards"] = "Вперёд",
-                        ["Clockwise"] = "90° по часовой",
-                        ["Backwards"] = "Назад",
-                        ["Counter-clockwise"] = "90° против часовой",
-                    },
-                },
-                [SMazeIdentification.Func] = new()
-                {
-                    // English: Which button {1} in {0}?
-                    // Example: Which button moved you forwards in Maze Identification?
-                    Question = "Какая кнопка {1} {0}?",
-                    Arguments = new()
-                    {
-                        ["moved you forwards"] = "передвинула вас вперёд",
-                        ["turned you clockwise"] = "повернула вас по часовой",
-                        ["moved you backwards"] = "передвинула вас назад",
-                        ["turned you counter-clockwise"] = "повернула вас против часовой",
-                    },
-                },
-            },
-        },
-
         // Mazematics
         [typeof(SMazematics)] = new()
         {
@@ -12542,7 +12498,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
             ManualQuestions = new()
             {
                 ["What were the obtained digits?"] = "Какие цифры были получены?",
-                ["What was the final number from the iteration process?"] = "Какое число было финальным в итерационном процессе?",
             },
             Questions = new()
             {
@@ -12551,11 +12506,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
                     // English: What was the {1} obtained digit in {0}?
                     // Example: What was the first obtained digit in M-Seq?
                     Question = "Какая была {1}-я полученная цифра {0}?",
-                },
-                [SMSeq.Submitted] = new()
-                {
-                    // English: What was the final number from the iteration process in {0}?
-                    Question = "Какое было финальное число итерационного процесса {0}?",
                 },
             },
         },
@@ -13086,16 +13036,18 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
         // Not Colored Switches
         [typeof(SNotColoredSwitches)] = new()
         {
+            NeedsTranslation = true,
             ManualQuestions = new()
             {
-                ["What was the encrypted word?"] = "Какое слово было зашифровано?",
+                ["What letters were displayed when flipping the switches up?"] = "What letters were displayed when flipping the switches up?",
             },
             Questions = new()
             {
-                [SNotColoredSwitches.Word] = new()
+                [SNotColoredSwitches.Letters] = new()
                 {
-                    // English: What was the encrypted word in {0}?
-                    Question = "Какое было зашифрованное слово {0}?",
+                    // English: What letter was displayed when the {1} switch was flipped up in {0}?
+                    // Example: What letter was displayed when the first switch was flipped up in Not Colored Switches?
+                    Question = "What letter was displayed when the {1} switch was flipped up in {0}?",
                 },
             },
         },
@@ -15821,29 +15773,6 @@ public class Translation_ru : TranslationBase<TranslationInfo<Translation_ru.Que
                         ["Black"] = "Black",
                         ["White"] = "White",
                     },
-                },
-            },
-        },
-
-        // Recursive Password
-        [typeof(SRecursivePassword)] = new()
-        {
-            ManualQuestions = new()
-            {
-                ["What were the incomplete words?"] = "Какие были обрывки слов?",
-                ["What was the password?"] = "Какой был пароль?",
-            },
-            Questions = new()
-            {
-                [SRecursivePassword.NonPasswordWords] = new()
-                {
-                    // English: Which of these words appeared, but was not the password, in {0}?
-                    Question = "Какое из этих слов присутствовало, но не являлось верным ответом {0}?",
-                },
-                [SRecursivePassword.Password] = new()
-                {
-                    // English: What was the password in {0}?
-                    Question = "Какой пароль был верным ответом {0}?",
                 },
             },
         },
